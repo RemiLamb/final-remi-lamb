@@ -33,6 +33,15 @@ footer a{
   margin-right: auto;
 }
 
+h1, h2, h3, p {
+    color: #000;
+text-align: center;
+font-family: "Joti One";
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+}
+
 .grid-col-6 div{
   border: none;
 }

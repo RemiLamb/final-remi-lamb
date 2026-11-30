@@ -1,0 +1,33 @@
+body {
+      background: linear-gradient (#FF9720, #F9F3C0, #FF9720);
+}
+
+header {
+    background-color: white;
+}
+
+header a{
+    background-color: #C0EAF9;
+    color: #232752;
+    text-decoration: none;
+}
+
+footer {
+    background-color: white;
+}
+
+footer a{
+    background-color: #C0EAF9;
+    color: #232752;
+    text-decoration: none;
+}
+
+.Core-Info {
+    
+}
+.image-banner {
+    
+}
+.what-we-do {
+
+}
